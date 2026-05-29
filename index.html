@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1a6b3c" />
+    <title>Valongo Verde — Parques, jardins e trilhos de Valongo</title>
+    <meta name="description" content="Guia interativo de espaços verdes, trilhos e percursos do concelho de Valongo e região envolvente, Portugal." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+    <style>
+      :root {
+        --vv-bg: #f5f5f7;
+        --vv-card: #ffffff;
+        --vv-green: #1a6b3c;
+        --vv-accent: #34a85a;
+        --vv-text: #1d1d1f;
+        --vv-muted: #6e6e73;
+        --vv-border: #d2d2d7;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html { scroll-behavior: smooth; font-size: 17px; }
+      body {
+        font-family: 'DM Sans', system-ui, sans-serif;
+        background-color: var(--vv-bg);
+        color: var(--vv-text);
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+      .leaflet-container { border-radius: 24px; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
